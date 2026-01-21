@@ -1,0 +1,7 @@
+{
+  "name": "백산이엔지 안전·보건 의견청취",
+  "description": "백산이엔지 근로자의 안전, 보건 및 작업환경 개선을 위한 의견 수집 및 AI 분석 플랫폼입니다.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
